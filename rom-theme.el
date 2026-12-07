@@ -8,7 +8,7 @@
 
 (custom-theme-set-faces
  'rom
- '(default ((t (:background "#f5f5f0" :foreground "#000000"))))
+ '(default ((t (:background "#ededed" :foreground "#000000"))))
  '(diff-added ((t (:background "#caedca"))))
  '(diff-refine-added ((t (:background "#a9d9a9"))))
  '(diff-refine-removed ((t (:background "#e3b5b5"))))
@@ -23,7 +23,7 @@
  '(font-lock-string-face ((t (:foreground "#104e57"))))
  '(font-lock-variable-name-face ((t (:foreground "#2f3357"))))
  '(font-lock-warning-face ((t (:foreground "#961f0b" :bold t))))
- '(fringe ((t (:background "#f5f5f0"))))
+ '(fringe ((t (:background "#ededed"))))
  '(highlight ((t (:background "#d0ebf2"))))
  '(minibuffer-depth-indicator ((t (:background "#03296b" :foreground "#ffffff"))))
  '(minibuffer-nonselected ((t (:background "#4e0191" :foreground "#ffffff"))))
