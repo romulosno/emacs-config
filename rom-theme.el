@@ -32,7 +32,7 @@
  '(mode-line-inactive ((t (:background "#dedede" :foreground "#606266" :box "#939393"))))
  '(pulse-highlight-face ((t (:extend nil :background "#84b0e8"))))
  '(pulse-highlight-start-face ((t (:background "#a4c4ed"))))
- '(region ((t (:background "#d5d7db"))))
+ '(region ((t (:background "#e0dcca"))))
  '(sh-quoted-exec ((t (:foreground "dark magenta"))))
  '(success ((t (:foreground "ForestGreen" :bold t))))
  '(tab-bar ((t (:background "#e0e0e0" :foreground "#000000" :box "#939393"))))
