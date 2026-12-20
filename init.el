@@ -14,8 +14,8 @@
   (unless (package-installed-p pac)
     (package-install pac)))
 
-;; Font
-(pcase system-name
+;; Font and theme
+(pcase (system-name)
   ("alien"
    (add-to-list 'default-frame-alist '(font . "JetBrains Mono:pixelsize=16")))
   ("doa"
@@ -25,7 +25,6 @@
    (set-fontset-font t 'symbol (font-spec :family "Segoe UI Emoji") nil 'prepend)
    (set-fontset-font t 'emoji  (font-spec :family "Segoe UI Emoji") nil 'prepend)))
 
-;; Themes
 (load-theme 'rom t)
 
 ;; Init screen
