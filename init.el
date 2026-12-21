@@ -41,6 +41,7 @@
 		(:propertize (:eval default-directory) face (:foreground "gray30")) " "
 		mode-line-format-right-align
 		(compilation-in-progress "Compilando")
+		(:propertize (defining-kbd-macro "MACRO") face font-lock-warning-face)
 		" "(flymake-mode flymake-mode-line-counters)
 		" "(:propertize (:eval (symbol-name major-mode)) face bold) " "
 		" %l:%c "
